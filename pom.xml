@@ -9,7 +9,7 @@
 		<version>2.7.5</version>
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.masai</groupId>
+	<groupId>com.blog</groupId>
 	<artifactId>Blog_Application</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>Blog_Application</name>
